@@ -18,10 +18,11 @@ aurora-dsql
 authoring-mwaa-workflow
 aws-ai-ml
 aws-amplify
+aws-app-monetization
 aws-auth
 aws-billing-and-cost-management
-aws-blocks
 aws-cdk
+aws-cdk-blocks
 aws-cleanrooms
 aws-cloudformation
 aws-compute
@@ -75,6 +76,7 @@ developing-applications-on-managed-service-for-apache-flink
 directconnect
 dms-schema-conversion
 enabling-lambda-vpc-internet-access
+estimating-aws-workload-costs
 exploring-data-catalog
 exporting-rds-to-s3
 finding-aws-customer-stories
@@ -97,6 +99,7 @@ querying-aws-cloudwatch
 querying-aws-redshift
 querying-aws-s3
 querying-aws-sagemaker-catalog
+querying-aws-sagemaker-unified-studio-system-tables
 querying-data-lake
 rds-db2
 rds-oracle
@@ -129,3 +132,4 @@ troubleshooting-efs
 troubleshooting-s3-files
 upgrading-mwaa-environments
 waf
+writing-agentcore-policy
